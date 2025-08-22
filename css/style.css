@@ -1,0 +1,144 @@
+body {
+  margin: 0;
+  background-color: #f7ecde;
+}
+
+/* this is bvariable */
+
+:root {
+  --h1_fonts: "Pacifico", cursive;
+  --paragraph_fontsa: "Righteous", sans-serif;
+}
+
+/* css h1 */
+.perant > h1 {
+  font-family: var(--h1_fonts);
+  color: rgb(53, 46, 40);
+  font-size: 50px;
+  line-height: normal;
+  font-weight: 500;
+  position: relative;
+}
+
+.perant > h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  margin-bottom: 17px;
+  bottom: 0px;
+  width: 100%;
+  height: 15px;
+  background-color: #fec260;
+  z-index: -1;
+  transition: 0.3s ease;
+}
+
+.perant > h1:hover::after {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 38px;
+}
+
+/* input classs */
+i {
+  color: rgb(33, 37, 41);
+  font-size: 20px;
+  font-weight: 900;
+  line-height: 20px;
+}
+
+.item > p {
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 600;
+}
+
+/* p css */
+
+.item_1 {
+  font-size: 25px;
+  font-weight: 500;
+  line-height: 30px;
+  font-family: var(--paragraph_fontsa);
+}
+
+.item_1 p {
+  background: linear-gradient(to right, #40a55b, #b2ac4a);
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  display: inline-block;
+}
+
+/* color button css */
+
+.color_b {
+  background-color: #d1512d !important;
+  color: white;
+}
+
+.color_b:hover {
+  color: white !important;
+}
+
+.boda_java {
+  margin-top: 0 !important;
+  padding-top: 0 !important;
+}
+
+/* color bottun */
+.btn-visit {
+  background-color: #9eb23b;
+  color: white;
+  border: none;
+}
+
+.btn-visit i {
+  color: white;
+}
+
+.btn-delete {
+  background-color: #d30820;
+  color: white;
+  border: none;
+}
+
+.btn-delete i {
+  color: white;
+}
+
+.btn-visit:hover,
+.btn-delete:hover {
+  background-color: #9eb23b !important;
+  color: white !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.btn-visit:hover i,
+.btn-delete:hover i {
+  color: white !important;
+}
+
+.btn-delete {
+  background-color: #d30820;
+  color: white;
+  border: none;
+}
+
+.btn-delete i {
+  color: white;
+}
+
+.btn-delete:hover {
+  background-color: #d30820 !important;
+  color: white !important;
+  box-shadow: none !important;
+  border: none !important;
+}
+
+.btn-delete:hover i {
+  color: white !important;
+}
